@@ -1,7 +1,7 @@
 ---
 ## Contato
 
-Se você tiver alguma dúvida, entre em contato conosco através do [email](mailto:seu-email@dominio.com).
+Se você tiver alguma dúvida, entre em contato conosco através do [email](mailto:sbc-ufrn-ras@ieee.org).
 
 ## Links Úteis
 
