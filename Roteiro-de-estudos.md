@@ -1,8 +1,4 @@
-1. Fundamentos de Python
-   - Instalação e Configuração
-     - Instalação do Python e configuração do ambiente.
-     - Introdução ao Jupyter Notebook e IDEs (ex: PyCharm, VSCode).
-
+# 1. Fundamentos de Python
    - Sintaxe Básica
      - Tipos de dados (inteiros, floats, strings, listas, tuplas, dicionários).
      - Operadores (aritméticos, lógicos, relacionais).
@@ -14,7 +10,7 @@
      - Entrada de dados pelo usuário.
      - Leitura e escrita de arquivos de texto.
 
-2. Programação Orientada a Objetos (POO)
+# 2. Programação Orientada a Objetos (POO)
    - Conceitos Básicos
      - Classes e objetos.
      - Métodos e atributos.
@@ -26,7 +22,7 @@
      - Sobrecarga de operadores.
      - Gerenciamento de exceções.
 
- 3. Estruturas de Dados e Algoritmos
+# 3. Estruturas de Dados e Algoritmos
    - Estruturas de Dados
      - Listas, pilhas, filas, conjuntos, dicionários.
      - Algoritmos de busca e ordenação.
@@ -37,7 +33,7 @@
      - Introdução ao Pandas para análise de dados.
      - Manipulação de séries temporais e dados tabulares.
 
-4. Bibliotecas e Ferramentas Avançadas
+# 4. Bibliotecas e Ferramentas Avançadas
    - Trabalhando com APIs
      - Requests para consumir APIs REST.
      - JSON e manipulação de dados estruturados.
@@ -51,7 +47,7 @@
      - Uso do pip e virtual environments.
      - Criação e publicação de pacotes Python.
 
- 5. Trabalhando com Planilhas e Documentos
+# 5. Trabalhando com Planilhas e Documentos
    - Excel e CSV
      - Leitura e escrita de arquivos CSV com o Pandas.
      - Manipulação de planilhas Excel com openpyxl e xlsxwriter.
@@ -65,7 +61,7 @@
      - Acesso e manipulação de Google Sheets via API.
      - Automação de tarefas com Google Docs API.
 
- 6. Projetos Práticos e Estudos de Caso
+# 6. Projetos Práticos e Estudos de Caso
    - *Mini Projetos*
      - Criar um analisador de dados para planilhas financeiras.
      - Desenvolvimento de um gerador de relatórios em PDF.
